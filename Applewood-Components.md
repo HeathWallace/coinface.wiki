@@ -1,8 +1,10 @@
 This is @Dans output from the meeting, all of these need to be raised as issues and built into the storybook workflow. 
 
-* Button
-  * Primary
-  * Secondary 
+~~Ticket raised~~
+
+* ~~Button~~
+  * ~~Primary~~
+  * ~~Secondary~~
 * Header
 * Identity icon
   * Known: Skype profile picture and first name
@@ -16,7 +18,7 @@ This is @Dans output from the meeting, all of these need to be raised as issues 
   * Amount
   * Time
   * Trust
-* Settings icon
+* ~~Settings icon~~
 * Settings (drawer?)
 * Address input
 * Trust Setting
